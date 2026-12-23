@@ -139,8 +139,8 @@ class ChatConsumer(AsyncJsonWebsocketConsumer):
                 "type":"chat.message",
                 "message":message,
                 "user":user_info(self.user),
-            }
-        )
+            },
+       )
 
     async def chat_message(self,event):
 
@@ -149,3 +149,4 @@ class ChatConsumer(AsyncJsonWebsocketConsumer):
             "message":event["message"],
             "user":event["user"],
         })
+
